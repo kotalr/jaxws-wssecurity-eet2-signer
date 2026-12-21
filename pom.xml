@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://apache.org"
+         xmlns:xsi="http://w3.org"
+         xsi:schemaLocation="http://apache.org https://apache.org">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>cz.b2b</groupId>
+    <artifactId>jaxws-wssecurity-eet2-signer</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <name>JAX-WS WS-Security SOAP Signature Handler (EET 2.0)</name>
+    <description>Lightweight JAX-WS SOAPHandler for signing outbound SOAP messages according to OASIS WS-Security 1.0 (X.509) in Java (Jakarta EE). Ready for Czech EET 2.0.</description>
+    <url>https://kasaq.cz</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org</url>
+        </license>
+    </licenses>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <jakarta.xml.ws.version>4.0.2</jakarta.xml.ws.version>
+    </properties>
+
+    <dependencies>
+        <!-- Jakarta XML Web Services API (zahrnuje i jakarta.xml.soap-api) -->
+        <dependency>
+            <groupId>jakarta.xml.ws</groupId>
+            <artifactId>jakarta.xml.ws-api</artifactId>
+            <version>${jakarta.xml.ws.version}</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+</project>
